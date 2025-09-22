@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LMS Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <div id="login-page">
+            <div class="login-container">
+                <h2>Welcome to the LMS</h2>
+                <input type="email" id="email" placeholder="Email">
+                <input type="password" id="password" placeholder="Password">
+                <button id="login-btn">Login</button>
+            </div>
+        </div>
+
+        <div id="dashboard-page" class="hidden">
+            <div class="dashboard-container">
+                <h2>Courses</h2>
+                <div id="course-grid"></div>
+            </div>
+        </div>
+
+        <div id="course-detail-page" class="hidden">
+            <div class="course-detail-container">
+                <button id="back-to-dashboard">Back to Courses</button>
+                <div id="course-content"></div>
+                <h3>Lessons</h3>
+                <div id="lesson-list"></div>
+            </div>
+        </div>
+
+        <div id="lesson-page" class="hidden">
+            <div class="lesson-container">
+                <button id="back-to-course">Back to Lessons</button>
+                <div id="lesson-content"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
